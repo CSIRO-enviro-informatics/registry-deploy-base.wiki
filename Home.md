@@ -17,3 +17,5 @@ annnotation | meaning
 `ui:hierarchyRootType` | A class, an entry whose type includes this class will be treated as a root entry
 `ui:hierarchyRootProperty` | A property, an entry which has a value for this property will be treated as a root entry (e.g. `skos:topConceptOf`)
 `ui:hierarchyChildProperty` | A string defining a SPARQL path expression for how to locate a child entry from its parent (e.g. `"skos:narrower|^skos:broader"`)
+
+Where `ui` is `http://purl.org/linked-data/registry-ui#`.
